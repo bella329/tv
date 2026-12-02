@@ -56,6 +56,8 @@ http://173.208.234.146/live/cctv2.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV3
 http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="CCTV",cctv3hd
+http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="CCTV",CCTV-3HD
 http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-3HD
@@ -66,6 +68,8 @@ http://198.204.228.26/live/cctv3hd.m3u8
 http://173.208.212.130:8181/720p/cctv3.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-3综艺
 http://173.208.212.130:8181/1080p/cctv3.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-3综艺
+http://sagrad.org:8181/3m1080p/cctv3.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-3HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-3HD
@@ -76,6 +80,8 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8
 http://192.151.150.154/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV3綜藝
 http://173.208.234.146/live/cctv3.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV4中文国际
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476884.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-4HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV4
@@ -86,8 +92,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009
 http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-4HD
 http://192.151.150.154/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-4HD
-http://198.204.228.26/live/cctv4hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-4中文国际
 http://173.208.212.130:8181/720p/cctv4.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-4中文国际
@@ -135,7 +139,11 @@ http://173.208.234.146/live/cctv5.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-5+HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-5+HD
+http://120.76.248.139/live/bfgd/4200000246.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-5+HD
 http://107.150.60.122/live/cctv5p.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-5+HD
+http://198.204.228.26/live/cctv5p.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-5+HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-5+HD
@@ -170,6 +178,8 @@ http://sagrad.org:8181/3m1080p/cctv6.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-6HD
 http://107.150.60.122/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV6-电影
+http://183.239.248.218:8181/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="CCTV",CCTV6 电影HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV6 电影HD
@@ -190,6 +200,10 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
 http://107.150.60.122/live/cctv7hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-7HD
 http://192.151.150.154/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-7国防军事
+http://173.208.212.130:8181/720p/cctv7.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-7国防军事
+http://sagrad.org:8181/3m1080p/cctv7.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-7HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-7HD
@@ -212,6 +226,8 @@ http://107.150.60.122/live/cctv8hd.m3u8
 http://192.151.150.154/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-8HD
 http://198.204.228.26/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-8电视剧
+http://173.208.212.130:8181/720p/cctv8.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-8电视剧
 http://173.208.212.130:8181/1080p/cctv8.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-8电视剧
@@ -258,6 +274,12 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 http://107.150.60.122/live/cctv10hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-10HD
 http://192.151.150.154/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-10科教
+http://173.208.212.130:8181/720p/cctv10.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-10科教
+http://173.208.212.130:8181/1080p/cctv10.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-10科教
+http://sagrad.org:8181/3m1080p/cctv10.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-10HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-10HD
@@ -276,6 +298,12 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 http://107.150.60.122/live/cctv11hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-11HD
 http://192.151.150.154/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-11戏曲
+http://173.208.212.130:8181/720p/cctv11.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-11戏曲
+http://173.208.212.130:8181/1080p/cctv11.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-11戏曲
+http://sagrad.org:8181/3m1080p/cctv11.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-11HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-11HD
@@ -337,6 +365,8 @@ http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-14少儿
 http://173.208.212.130:8181/720p/cctv14.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-14少儿
+http://173.208.212.130:8181/1080p/cctv14.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-14少儿
 http://sagrad.org:8181/3m1080p/cctv14.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-14HD
 http://107.150.60.122/live/cctv14hd.m3u8
@@ -372,6 +402,8 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476901.m3u8
 http://192.151.150.154/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV15音樂
 http://173.208.234.146/live/cctv15.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV16 奥林匹克
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-16HD
 http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",cctv16hd
@@ -382,8 +414,6 @@ http://107.150.60.122/live/cctv16hd.m3u8
 http://198.204.228.26/live/cctv16hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-16奥林匹克
 http://173.208.212.130:8181/720p/cctv16.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-16奥林匹克
-http://173.208.212.130:8181/1080p/cctv16.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-16奥林匹克
 http://sagrad.org:8181/3m1080p/cctv16.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-16HD
@@ -411,13 +441,13 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",cctv17hd
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="CCTV",CCTV-17HD
+http://120.76.248.139/live/bfgd/4200000204.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-17HD
 http://107.150.60.122/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-17HD
 http://192.151.150.154/live/cctv17hd.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-17HD
-http://198.204.228.26/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-17农业农村
-http://173.208.212.130:8181/1080p/cctv17.m3u8
+http://173.208.212.130:8181/720p/cctv17.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-17农业农村
 http://sagrad.org:8181/3m1080p/cctv17.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-17HD
@@ -554,6 +584,8 @@ http://198.204.228.26/live/nxss.m3u8
 http://198.204.228.26/live/sjdl.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-怀旧剧场
 http://198.204.228.26/live/hjjc.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-央视台球
+http://198.204.228.26/live/ystq.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-央视文化精品
 http://198.204.228.26/live/ysjp.m3u8
 #EXTINF:-1 group-title="CCTV",CCTV-卫生健康
@@ -642,6 +674,17 @@ http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 #EXTINF:-1 group-title="CCTV",CCTV-Nostalgia Theater (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+哈港台,#genre#
+#EXTINF:-1 group-title="哈港台",澳门体育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709862.m3u8
+#EXTINF:-1 group-title="哈港台",beIN SPORTS 1
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709511.m3u8
+#EXTINF:-1 group-title="哈港台",HUBSPORTS1
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709967.m3u8
+#EXTINF:-1 group-title="哈港台",AstroSportsPlus HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477795.m3u8
+#EXTINF:-1 group-title="哈港台",beIN SPORTS 2
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709101.m3u8
 美国UA(挂梯子),#genre#
 #EXTINF:-1 group-title="美国UA(挂梯子)",FOX NEWS
 https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary_400.m3u8
@@ -652,16 +695,31 @@ http://138.121.15.230:9002/FOX-NEWS/index.m3u8
 #EXTINF:-1 group-title="美国UA(挂梯子)",Womens_Sports_Network
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network480.m3u8
 咪咕央视2,#genre#
+#EXTINF:-1 group-title="咪咕央视2",广东体育
+http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 #EXTINF:-1 group-title="咪咕央视2",五星体育HD
 http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub
 #EXTINF:-1 group-title="咪咕央视2",天津体育
 http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 #EXTINF:-1 group-title="咪咕央视2",广东体育
+http://107.150.60.122/live/gdty.m3u8
+#EXTINF:-1 group-title="咪咕央视2",广东体育
 http://192.151.150.154/live/gdty.m3u8
+#EXTINF:-1 group-title="咪咕央视2",广东体育
+http://198.204.228.26/live/gdty.m3u8
+#EXTINF:-1 group-title="咪咕央视2",新疆汉语体育健康
+http://198.204.228.26/live/xjtv7.m3u8
+天翼有线,#genre#
+#EXTINF:-1 group-title="天翼有线",屿风体育
+https://live.ottiptv.cc/douyu/10329889
+#EXTINF:-1 group-title="天翼有线",我的体育老师
+https://live.ottiptv.cc/yy/1382745169
 其他频道,#genre#
 #EXTINF:-1 group-title="其他频道",Trace Sports
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 大陸,#genre#
+#EXTINF:-1 group-title="大陸",广东体育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476954.m3u8
 #EXTINF:-1 group-title="大陸",劲爆体育
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708830.m3u8
 港澳,#genre#
@@ -672,43 +730,11 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709862.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709511.m3u8
 #EXTINF:-1 group-title="新加坡",HUBSPORTS1
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709967.m3u8
-#EXTINF:-1 group-title="新加坡",HUBSPORTS2
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709973.m3u8
 馬來西亞,#genre#
 #EXTINF:-1 group-title="馬來西亞",AstroSportsPlus HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477795.m3u8
 #EXTINF:-1 group-title="馬來西亞",beIN SPORTS 2
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709101.m3u8
-美国,#genre#
-#EXTINF:-1 group-title="美国",beIN SPORTS 2
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709581.m3u8
-#EXTINF:-1 group-title="美国",beIN SPORTS 3
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709582.m3u8
-#EXTINF:-1 group-title="美国",EUROSPORT
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709098.m3u8
-#EXTINF:-1 group-title="美国",FOX EAST
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709662.m3u8
-#EXTINF:-1 group-title="美国",Fox News
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709279.m3u8
-#EXTINF:-1 group-title="美国",Fox
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709280.m3u8
-#EXTINF:-1 group-title="美国",TNTSport1
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709389.m3u8
-#EXTINF:-1 group-title="美国",TNTSport3
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709391.m3u8
-#EXTINF:-1 group-title="美国",TNTSport4
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709392.m3u8
-#EXTINF:-1 group-title="美国",FOX Sports 1
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477698.m3u8
-#EXTINF:-1 group-title="美国",FOX BUSINESS NETWORK
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476621.m3u8
-加拿大,#genre#
-#EXTINF:-1 group-title="加拿大",SPORTSNET ONTARIO
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709610.m3u8
-#EXTINF:-1 group-title="加拿大",SPORTSNET ONE
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709611.m3u8
-#EXTINF:-1 group-title="加拿大",SPORTSNET WORLD
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709612.m3u8
 にほん,#genre#
 #EXTINF:-1 group-title="にほん",J SPORTS 3 HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709248.m3u8
@@ -721,19 +747,12 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709183.m3u8
 한국,#genre#
 #EXTINF:-1 group-title="한국",SBS SPORTS
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709146.m3u8
-#EXTINF:-1 group-title="한국",TVN SPORTS
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709147.m3u8
-#EXTINF:-1 group-title="한국",ENA SPORTS
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709148.m3u8
 泰國,#genre#
 #EXTINF:-1 group-title="泰國",T Sports 7
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476875.m3u8
 菲律賓,#genre#
 #EXTINF:-1 group-title="菲律賓",PREMIERSPORTS
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708699.m3u8
-英国,#genre#
-#EXTINF:-1 group-title="英国",EUROSPORT
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709098.m3u8
 體育頻道,#genre#
 #EXTINF:-1 group-title="體育頻道",W-Sport
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/649333.m3u8
@@ -753,28 +772,8 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709101.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709511.m3u8
 #EXTINF:-1 group-title="體育頻道",beIN SPORTS 3
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709513.m3u8
-#EXTINF:-1 group-title="體育頻道",HUBSPORTS2
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709973.m3u8
-#EXTINF:-1 group-title="體育頻道",HUBSPORTS3
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709974.m3u8
-#EXTINF:-1 group-title="體育頻道",beIN SPORTS 3
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709582.m3u8
-#EXTINF:-1 group-title="體育頻道",SportsNet 360
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709609.m3u8
-#EXTINF:-1 group-title="體育頻道",SPORTSNET ONTARIO
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709610.m3u8
-#EXTINF:-1 group-title="體育頻道",SPORTSNET WORLD
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709612.m3u8
-#EXTINF:-1 group-title="體育頻道",SPORTSNET PACIFIC
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709613.m3u8
-#EXTINF:-1 group-title="體育頻道",TNTSport1
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709389.m3u8
-#EXTINF:-1 group-title="體育頻道",TNTSport3
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709391.m3u8
-#EXTINF:-1 group-title="體育頻道",TNTSport4
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709392.m3u8
-#EXTINF:-1 group-title="體育頻道",FOX SPORTS2
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477700.m3u8
+#EXTINF:-1 group-title="體育頻道",广东体育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476954.m3u8
 #EXTINF:-1 group-title="體育頻道",J SPORTS 1 HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709246.m3u8
 #EXTINF:-1 group-title="體育頻道",J SPORTS 3 HD
@@ -791,15 +790,9 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709189.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709262.m3u8
 #EXTINF:-1 group-title="體育頻道",SBS SPORTS
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709146.m3u8
-#EXTINF:-1 group-title="體育頻道",ENA SPORTS
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709148.m3u8
-#EXTINF:-1 group-title="體育頻道",JTBC Sports
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709179.m3u8
 #EXTINF:-1 group-title="體育頻道",PREMIERSPORTS
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708699.m3u8
 新聞頻道,#genre#
-#EXTINF:-1 group-title="新聞頻道",Fox News
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709279.m3u8
 #EXTINF:-1 group-title="新聞頻道",FOX
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709183.m3u8
 📺央卫高清1,#genre#
